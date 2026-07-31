@@ -56,19 +56,30 @@ SCPS/
 │   ├── index.php
 │   ├── login.php
 │   ├── reserve.php
+│   ├── test_connect.php
+│   └── test_db.php
+│
+├── html/
+│   ├── changepassword3.html
+│   ├── dashboard.html
+│   ├── help.html
+│   ├── login.html
+│   ├── personaldetails1.html
+│   ├── pricing.html
+│   ├── register.html
+│   ├── reservations.html
+│   ├── slotSelection.html
+│   └── vehicledetails2.html
 │
 ├── images/
-├── dashboard.html
-├── login.html
-├── register.html
-├── reservations.html
-├── slotSelection.html
-├── pricing.html
-├── help.html
-├── styles.css
-├── script.js
+│
+├── .gitignore
+├── header-sidebar.js
 ├── personalinfo.js
-└── README.md
+├── README.md
+├── script.js
+└── styles.css
+```
 ```
 
 ---
