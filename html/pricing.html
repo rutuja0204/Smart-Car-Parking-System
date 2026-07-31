@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Pricing Table</title>
+    <script src="script.js"></script>
+    <script src="header-sidebar.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="logo">
+                <img src="Website-logo.jpg" height="80" alt="Website Logo">
+            </div>
+            <nav>
+                <button onclick="showDashboard()">Dashboard</button>
+                <button onclick="showReservationPage()">Reservations</button>
+                <button onclick="showSubscriptionPage()">Subscription</button>
+                <button onclick="showHelpPage()">Help</button>
+            </nav>
+            <!-- Profile Image with Dropdown Menu -->
+            <div class="profile-container">
+                <img src="UserProfilePhoto.png" alt="Profile Image" id="profile-img" class="profile-img">
+
+                <div id="dropdown-menu" class="dropdown-menu">
+                    
+                    <div class="user-info">
+                        <img src="UserProfilePhoto.png" class="user-pic" alt="User Profile">
+                        <p id="username-display" class="user-name">Username</p>
+                    </div>
+                    <hr>
+                    <button id="user-profile" onclick="showPersonalDetailsPage()">User Profile</button>
+                    <button id="change-password" onclick="showChangePasswordPage()">Change Password</button>
+                    <button id="logout-btn" onclick="showLogout()">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="Subscription" class="page" style="display: block;">
+        <div class="pricing-table">
+            <div class="pricing-column">
+                <h3>Basic Plan</h3>
+                <p class="price">Rs 100/month</p>
+                <ul>
+                    <li>Feature 1</li>
+                    <li>Feature 2</li>
+                    <li>Feature 3</li>
+                </ul>
+                <button>Select</button>
+            </div>
+        <div class="pricing-column">
+            <h3>Standard Plan</h3>
+            <p class="price">Rs 200/month</p>
+            <ul>
+                <li>Feature 1</li>
+                <li>Feature 2</li>
+                <li>Feature 3</li>
+                <li>Feature 4</li>
+            </ul>
+            <button>Select</button>
+        </div>
+        <div class="pricing-column">
+            <h3>Premium Plan</h3>
+            <p class="price">Rs 300/month</p>
+            <ul>
+                <li>Feature 1</li>
+                <li>Feature 2</li>
+                <li>Feature 3</li>
+                <li>Feature 4</li>
+                <li>Feature 5</li>
+            </ul>
+            <button>Select</button>
+        </div>
+    </div>
+</body>
+</html>
